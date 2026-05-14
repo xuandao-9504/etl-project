@@ -8,7 +8,7 @@ requirements = Path(
 
 setup(
     name="crypto_etl_project",
-    version="0.1.0",
+    version="1.0.0",
     description="Crypto ETL Pipeline Project",
     packages=find_packages(),
     install_requires=requirements,
@@ -17,7 +17,7 @@ setup(
         'console_scripts': [
 
 # 2. ETL実行
-            "run-etl=etl.main:main"
+            "run-etl=etl.main:main",
 
 # 3. 検索CLI
             'search-data=cli.search:main'
