@@ -80,7 +80,7 @@ def run_statistics_query(conn, target_coin):
 
 
 # 5. アプリケーション実行
-def run_app():
+def main():
 
     try:
 
@@ -172,4 +172,4 @@ def run_app():
 
 if __name__ == "__main__":
 
-    run_app()
+    main()
